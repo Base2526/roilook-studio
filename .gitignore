@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.roilook/
+*.log
+*.tmp
+*.partial.mp4
+build/
+dist/
+*.spec
+demo-output/
